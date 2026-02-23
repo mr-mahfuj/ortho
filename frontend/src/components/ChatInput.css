@@ -1,0 +1,94 @@
+.chat-input-container {
+  border-top: 1px solid #e5e7eb;
+  background-color: #fff;
+  padding: 1rem;
+}
+
+.chat-input-form {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #f3f4f6;
+  border-radius: 1.5rem;
+  padding: 0.5rem;
+}
+
+.upload-button,
+.send-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.upload-button:hover {
+  background-color: #e5e7eb;
+}
+
+.send-button {
+  color: #2563eb;
+}
+
+.send-button:hover:not(:disabled) {
+  background-color: #dbeafe;
+}
+
+.send-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.file-input {
+  display: none;
+}
+
+.text-input {
+  flex: 1;
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem;
+  color: #111827;
+  min-width: 0;
+}
+
+.text-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .chat-input-container {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .chat-input-form {
+    padding: 0.625rem;
+  }
+
+  .text-input {
+    font-size: 1rem;
+  }
+
+  .upload-button,
+  .send-button {
+    padding: 0.625rem;
+  }
+}
+
+/* Touch target size for mobile */
+@media (max-width: 767px) {
+  .upload-button,
+  .send-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

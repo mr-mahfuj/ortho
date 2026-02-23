@@ -1,0 +1,65 @@
+.image-preview-container {
+  padding: 0.5rem 0 1rem 0;
+}
+
+.image-preview {
+  position: relative;
+  display: inline-block;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-preview img {
+  display: block;
+  max-width: 200px;
+  max-height: 200px;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.remove-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: #fff;
+}
+
+.remove-button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.remove-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .image-preview img {
+    max-width: 300px;
+    max-height: 300px;
+  }
+
+  .remove-button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .remove-button svg {
+    width: 18px;
+    height: 18px;
+  }
+}
