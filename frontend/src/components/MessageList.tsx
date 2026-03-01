@@ -21,14 +21,17 @@ const MessageList = ({ messages }: MessageListProps) => {
     <div className="message-list">
       {messages.length === 0 ? (
         <div className="empty-state">
-          <p>Start a conversation by typing a message or uploading an image</p>
+          <p>Start a conversation by entering legal text to summarize</p>
         </div>
       ) : (
         messages.map((message) => (
-          <div key={message.id} className="message">
-            {message.image && (
-              <div className="message-image">
-                <img src={message.image} alt="Uploaded" />
+          <div
+            key={message.id}
+            className={`message ${message.sender === "ai" ? "message--ai" : "message--user"}`}
+          >
+            {message.sender && (
+              <div className="message-sender">
+                {message.sender === "ai" ? "AI" : "You"}
               </div>
             )}
             {message.text && <div className="message-text">{message.text}</div>}

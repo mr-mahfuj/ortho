@@ -33,16 +33,19 @@
   word-wrap: break-word;
 }
 
-.message-image {
-  margin-bottom: 0.5rem;
+.message--ai {
+  align-self: flex-start;
+  background-color: #eef2ff;
 }
 
-.message-image img {
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  border-radius: 0.5rem;
-  display: block;
+.message--user {
+  align-self: flex-end;
+}
+
+.message-sender {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.35rem;
 }
 
 .message-text {
@@ -53,24 +56,18 @@
 }
 
 .message-timestamp {
-  margin-top: 0.5rem;
+  margin-top: 0.2rem;
   font-size: 0.75rem;
   color: #9ca3af;
   text-align: right;
 }
 
-/* Responsive adjustments */
 @media (min-width: 768px) {
   .message {
     max-width: 70%;
   }
-
-  .message-image img {
-    max-width: 400px;
-  }
 }
 
-/* Scrollbar styling */
 .message-list::-webkit-scrollbar {
   width: 6px;
 }
@@ -80,10 +77,10 @@
 }
 
 .message-list::-webkit-scrollbar-thumb {
-  background: #d1d5db;
+  background: #5a84c2;
   border-radius: 3px;
 }
 
 .message-list::-webkit-scrollbar-thumb:hover {
-  background: #9ca3af;
+  background: #4a5d80;
 }

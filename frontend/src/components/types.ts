@@ -1,6 +1,6 @@
 export interface Message {
   id: string;
   text: string;
-  image?: string;
+  sender?: "user" | "ai";
   timestamp: Date;
 }

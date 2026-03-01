@@ -8,8 +8,8 @@
 }
 
 .chat-header {
-  padding: 1rem 1.5rem;
-  border-bottom: 1px solid #e5e7eb;
+  padding: 0.5rem 1.5rem;
+  border-bottom: 2px solid #d8dadf;
   background-color: #fff;
   position: sticky;
   top: 0;
@@ -18,9 +18,10 @@
 
 .chat-header h1 {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 600;
-  color: #111827;
+  color: #1e366a;
+  text-align: center;
 }
 
 /* Desktop styles */
